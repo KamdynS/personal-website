@@ -53,30 +53,6 @@ const experience: Role[] = [
       'Polars notebooks for ad-hoc data requests, and backend Lambdas serving data to customers in real time.',
     ],
   },
-  {
-    company: 'Boston College',
-    role: 'Graduate Technology Consultant',
-    years: '2023–2024',
-    bullets: [
-      'Supported more than 600 staff and faculty, maintained about 200 computers, and helped move departments onto JAMF.',
-    ],
-  },
-  {
-    company: 'Rose Debate Institute',
-    role: 'Teacher',
-    years: '2022–2023',
-    bullets: [
-      'Taught classical speech and debate to classes of 10–25 students, and helped run tournaments of more than 250 people each semester.',
-    ],
-  },
-  {
-    company: 'Wonder Event Rentals',
-    role: 'Operations Team Lead',
-    years: '2020–2022',
-    bullets: [
-      'Led a team of 15 handling about 25 events a week, with a 4.98/5 average rating across more than 130 reviews.',
-    ],
-  },
 ];
 
 const education = [
