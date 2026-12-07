@@ -15,13 +15,11 @@ const experience: Role[] = [
     role: 'Software Development Engineer II (Backend + AI Innovation)',
     years: '2025–now',
     bullets: [
-      'Designed the inference pipeline for a backfill that transcribed 6.99 million videos, about 5.4 million hours of audio, in 8 days with a 0.07% error rate.',
-      'Replaced a per-job Kubernetes design with warm GPU workers on SQS, fed from Postgres by a Go service, so model weights loaded once per pod instead of once per video.',
-      'Ran NVIDIA Parakeet and Silero VAD on 21 GPU nodes with three MPS pods each, overlapping preprocessing with ASR to keep GPUs at 92% average utilization.',
-      'Raised per-GPU speed from 24× to about 1,340× real time with VAD chunking, dynamic batching and pipelining, while cutting word error rate from 2.52% to 0.64% and peak VRAM from 23 GB to 6.6 GB.',
-      'Brought the estimated cost to under 2% of what AWS Transcribe would have charged.',
-      'Built semantic retrieval over video transcripts with PostgreSQL and pgvector, partitioned by tenant.',
-      'Designed the architecture for a prelaunch AI assistant with an MCP tool layer over existing APIs and user permissions, and set technical direction for the six engineers building it.',
+      'Backend and applied AI engineer on the media team, which handles video storage, serving and live streaming for Subsplash customers.',
+      'Led an inference project to transcribe the entire media library: 6.99 million videos, about 5.4 million hours of audio, in 8 days with a 0.07% error rate, at under 2% of the cost of AWS Transcribe. The same system now handles on-demand transcription.',
+      'Raised per-GPU speed from 24× to about 1,340× real time with NVIDIA Parakeet, Silero VAD chunking, dynamic batching and pipelining, while cutting word error rate from 2.52% to 0.64% and peak VRAM from 23 GB to 6.6 GB.',
+      'Ran the fleet on 21 GPU nodes with three MPS pods each at 92% average utilization, fed by a Postgres work queue and a Go service with idempotent result recording.',
+      'Set architectural direction while staying hands-on, working across engineering and infrastructure teams with a focus on reliability, performance and security.',
     ],
   },
   {
