@@ -19,7 +19,7 @@ const experience: Role[] = [
       'Replaced a per-job Kubernetes design with warm GPU workers on SQS, fed from Postgres by a Go service, so model weights loaded once per pod instead of once per video.',
       'Ran NVIDIA Parakeet and Silero VAD on 21 GPU nodes with three MPS pods each, overlapping preprocessing with ASR to keep GPUs at 92% average utilization.',
       'Raised per-GPU speed from 24× to about 1,340× real time with VAD chunking, dynamic batching and pipelining, while cutting word error rate from 2.52% to 0.64% and peak VRAM from 23 GB to 6.6 GB.',
-      'Brought the estimated cost to about $31K, against about $1.95M for AWS Transcribe.',
+      'Brought the estimated cost to under 2% of what AWS Transcribe would have charged.',
       'Built semantic retrieval over video transcripts with PostgreSQL and pgvector, partitioned by tenant.',
       'Designed the architecture for a prelaunch AI assistant with an MCP tool layer over existing APIs and user permissions, and set technical direction for the six engineers building it.',
     ],
